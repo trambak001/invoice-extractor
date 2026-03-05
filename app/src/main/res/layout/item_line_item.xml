@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp"
+    android:stretchColumns="1">
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/darker_gray">
+
+        <TextView
+            android:text="Description"
+            android:padding="8dp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white" />
+
+        <TextView
+            android:text="Qty"
+            android:padding="8dp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:gravity="end" />
+
+        <TextView
+            android:text="Unit Price"
+            android:padding="8dp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:gravity="end" />
+
+        <TextView
+            android:text="Total"
+            android:padding="8dp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:gravity="end" />
+
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/description"
+            android:text="Item Description"
+            android:padding="8dp"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/quantity"
+            android:text="1.00"
+            android:padding="8dp"
+            android:textSize="12sp"
+            android:gravity="end" />
+
+        <TextView
+            android:id="@+id/unitPrice"
+            android:text="100.00"
+            android:padding="8dp"
+            android:textSize="12sp"
+            android:gravity="end" />
+
+        <TextView
+            android:id="@+id/lineTotal"
+            android:text="100.00"
+            android:padding="8dp"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:gravity="end" />
+
+    </TableRow>
+
+</TableLayout>

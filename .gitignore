@@ -1,0 +1,58 @@
+# Gradle
+.gradle
+build/
+.gradle/
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+*.apk
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+
+# Proguard
+proguard/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.sublime-project
+.sublime-workspace
+
+# Local configuration file
+local.properties
+
+# Generated files
+.DS_Store
+*.swp
+*.swo
+*~
+.orig
+
+# Logs
+*.log
+
+# Firebase
+google-services.json
+
+# AAB files
+*.aab
+
+# Test reports
+**/test-results/
+**/androidTest-results/
+
+# Lint results
+lint-results.xml
+
+# Coverage
+coverage/

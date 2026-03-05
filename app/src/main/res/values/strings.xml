@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InvoiceExtractor</string>
+    <string name="action_capture_photo">Capture Photo</string>
+    <string name="action_upload_invoice">Upload Invoice</string>
+    <string name="invoice_number">Invoice Number</string>
+    <string name="vendor_name">Vendor Name</string>
+    <string name="invoice_date">Invoice Date</string>
+    <string name="total_amount">Total Amount</string>
+    <string name="ocr_confidence">OCR Confidence</string>
+    <string name="manual_review">Manual Review Needed</string>
+    <string name="extraction_timestamp">Extraction Timestamp</string>
+</resources>
